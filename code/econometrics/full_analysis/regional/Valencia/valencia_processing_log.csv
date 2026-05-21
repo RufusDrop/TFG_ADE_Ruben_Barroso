@@ -1,0 +1,2 @@
+region;raw_rows;after_room_filter;after_presence_filters;after_rational_filters;spatial_join_rows;presence_spatial_join_rows;financial_spatial_join_rows;sections_with_airbnb;sections_with_airbnb_presence;sections_with_airbnb_financial;regression_rows;models_estimable
+Valencia;7844;5782;5782;4463;4460;5776;4460;521;521;490;515;1

@@ -1,0 +1,2 @@
+region;raw_rows;after_room_filter;after_presence_filters;after_rational_filters;spatial_join_rows;presence_spatial_join_rows;financial_spatial_join_rows;sections_with_airbnb;sections_with_airbnb_presence;sections_with_airbnb_financial;regression_rows;models_estimable
+Menorca;3679;3484;3484;2410;2348;3401;2348;52;52;48;47;1

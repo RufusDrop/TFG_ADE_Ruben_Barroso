@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              vut_count   R-squared:                       0.843
+Model:                            OLS   Adj. R-squared:                  0.841
+Method:                 Least Squares   F-statistic:                     47.95
+Date:                Wed, 20 May 2026   Prob (F-statistic):           2.51e-25
+Time:                        14:37:04   Log-Likelihood:                -1574.1
+No. Observations:                 303   AIC:                             3156.
+Df Residuals:                     299   BIC:                             3171.
+Df Model:                           3                                         
+Covariance Type:                  HC3                                         
+================================================================================================
+                                   coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------
+Intercept                       45.8878      2.651     17.313      0.000      40.693      51.083
+viviendas_principales_std        2.1465      4.557      0.471      0.638      -6.784      11.077
+viviendas_no_principales_std   100.9352     10.534      9.582      0.000      80.288     121.582
+log_renta_std                    4.1770      2.838      1.472      0.141      -1.385       9.739
+==============================================================================
+Omnibus:                      178.208   Durbin-Watson:                   1.840
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             3403.489
+Skew:                           1.978   Prob(JB):                         0.00
+Kurtosis:                      18.935   Cond. No.                         1.86
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

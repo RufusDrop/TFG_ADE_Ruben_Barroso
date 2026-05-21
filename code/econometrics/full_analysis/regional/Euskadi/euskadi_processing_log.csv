@@ -1,0 +1,2 @@
+region;raw_rows;after_room_filter;after_presence_filters;after_rational_filters;spatial_join_rows;presence_spatial_join_rows;financial_spatial_join_rows;sections_with_airbnb;sections_with_airbnb_presence;sections_with_airbnb_financial;regression_rows;models_estimable
+Euskadi;6334;4471;4471;3579;3557;4446;3557;923;923;863;284;1

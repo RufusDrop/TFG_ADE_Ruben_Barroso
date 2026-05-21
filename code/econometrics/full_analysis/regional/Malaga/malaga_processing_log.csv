@@ -1,0 +1,2 @@
+region;raw_rows;after_room_filter;after_presence_filters;after_rational_filters;spatial_join_rows;presence_spatial_join_rows;financial_spatial_join_rows;sections_with_airbnb;sections_with_airbnb_presence;sections_with_airbnb_financial;regression_rows;models_estimable
+Malaga;9714;8580;8580;6304;6298;8570;6298;363;363;326;333;1

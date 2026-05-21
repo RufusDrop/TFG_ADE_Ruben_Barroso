@@ -1,0 +1,26 @@
+                             OLS Regression Results                            
+===============================================================================
+Dep. Variable:     Var_Precio_Alquiler   R-squared:                       0.011
+Model:                             OLS   Adj. R-squared:                  0.005
+Method:                  Least Squares   F-statistic:                     1.307
+Date:                 Wed, 20 May 2026   Prob (F-statistic):              0.272
+Time:                         14:37:06   Log-Likelihood:                 240.82
+No. Observations:                  333   AIC:                            -475.6
+Df Residuals:                      330   BIC:                            -464.2
+Df Model:                            2                                         
+Covariance Type:                   HC3                                         
+=================================================================================
+                    coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------
+Intercept         0.0898      0.007     13.701      0.000       0.077       0.103
+PTD_std           0.0108      0.014      0.767      0.443      -0.017       0.038
+log_renta_std    -0.0064      0.004     -1.442      0.149      -0.015       0.002
+==============================================================================
+Omnibus:                      538.435   Durbin-Watson:                   1.996
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):           151670.780
+Skew:                           8.681   Prob(JB):                         0.00
+Kurtosis:                     106.101   Cond. No.                         1.07
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

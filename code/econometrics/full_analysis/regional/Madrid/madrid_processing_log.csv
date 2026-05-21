@@ -1,0 +1,2 @@
+region;raw_rows;after_room_filter;after_presence_filters;after_rational_filters;spatial_join_rows;presence_spatial_join_rows;financial_spatial_join_rows;sections_with_airbnb;sections_with_airbnb_presence;sections_with_airbnb_financial;regression_rows;models_estimable
+Madrid;25000;16692;16692;10831;10831;16692;10831;1713;1713;1444;1689;1
